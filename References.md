@@ -1,6 +1,10 @@
 ## References
 
+Below papers are good references for our research
+
 ### Theory basis and analytic studies
+
+[Renormahzation of higher-derivative quantum gravity](https://journals.aps.org/prd/pdf/10.1103/PhysRevD.16.953)
 
 [Spherically Symmetric Solutions in Higher-Derivative Gravity](https://arxiv.org/pdf/1508.00010.pdf)
 
@@ -21,3 +25,12 @@ Nonlinear Elastodynamics and General Relativity](http://www.cds.caltech.edu/~mar
 
 ### Formulations in NR
 
+Two GH papers if we choose this way
+
+[Simulation of Binary Black Hole Spacetimes with a Harmonic Evolution Scheme](https://arxiv.org/pdf/gr-qc/0602115.pdf)
+
+[Generalized harmonic formulation in spherical symmetry](https://arxiv.org/pdf/0908.2500.pdf)
+
+We follow somewhat similar procedure from here 
+
+[Quasi-stationary solutions of self-gravitating scalar fields around black holes](https://arxiv.org/pdf/1412.8304.pdf)
