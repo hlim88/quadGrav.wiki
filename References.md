@@ -13,6 +13,8 @@ analytical approximation](https://arxiv.org/pdf/1705.09875.pdf)
 
 [On exact solutions to quadratic gravity](http://utf.mff.cuni.cz/~podolsky/2017/RT-gengrav.pdf)
 
+[Lichnerowicz Modes and Black Hole Families in Ricci Quadratic Gravity](https://arxiv.org/pdf/1704.05493.pdf)
+
 ### Discuss on well-posedness
 
 [About the Cauchy problem in Stelle's quadratic gravity](https://arxiv.org/abs/1811.07869)
