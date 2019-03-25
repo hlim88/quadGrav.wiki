@@ -36,3 +36,6 @@ Two GH papers if we choose this way
 We follow somewhat similar procedure from here 
 
 [Quasi-stationary solutions of self-gravitating scalar fields around black holes](https://arxiv.org/pdf/1412.8304.pdf)
+
+GH in 3+1
+[Generalized Harmonic Equations in 3+1 Form](https://arxiv.org/pdf/1109.1707.pdf)
